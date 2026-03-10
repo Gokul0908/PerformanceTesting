@@ -1,0 +1,5 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,grpThreads,allThreads,Latency,IdleTime,Connect
+1773122996682,509,HTTP Request 1,200,OK,Thread Group 1-1,text,true,,116684,1,1,463,0,377
+1773122997194,453,HTTP Request 2,200,OK,Thread Group 1-1,text,true,,117808,1,1,399,0,0
+1773122997648,130,HTTP Request 3,200,OK,Thread Group 1-1,text,true,,116739,1,1,53,0,0
+1773122997778,612,HTTP Request 4,200,OK,Thread Group 1-1,text,true,,117817,1,1,556,0,0
